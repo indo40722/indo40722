@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://indo40722.github.io/portfolio/">
+  <img src="./assets/github-profile-banner.png" alt="Akihiro — Web Developer / 2028. 使う人から考え、動くものをつくる。" width="100%" />
+</a>
+
 # こんにちは、Akihiroです 👋
 
 **HAL大阪 Web開発専攻｜2028年卒予定｜Webエンジニア志望**

@@ -221,21 +221,6 @@ Webカメラによる視点推定とOff-Axis Projectionを用いて、Three.js�
 | 2025.03.10 | HAL EVENT WEEK | 技術力賞 | Halter |
 | 2024.10.07 | アーティストサイトデザイン学内コンペ | 独創力賞 | アーティストサイトデザイン |
 
----
-
-## 📚 資格・検定
-
-主な資格・検定：
-
-- AWS Certified AI Practitioner
-- Google Cloud Digital Leader
-- AZ-900: Microsoft Azure Fundamentals
-- ウェブデザイン技能検定 3級
-- Webデザイナー検定 エキスパート / ベーシック
-- Python3エンジニア認定基礎試験
-- 基本情報技術者試験 科目A免除試験 合格
-
-[資格・検定の一覧](https://indo40722.github.io/portfolio/#certifications)
 
 ---
 

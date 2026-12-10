@@ -13,7 +13,6 @@
 **使う人から考え、動くものをつくる。**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-作品を見る-2450D9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://indo40722.github.io/portfolio/)
-[![GitHub](https://img.shields.io/badge/GitHub-indo40722-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/indo40722)
 
 [![主要作品 7件](https://img.shields.io/badge/主要作品-7件-2450D9?style=flat-square)](https://indo40722.github.io/portfolio/#works)
 [![受賞実績 11件](https://img.shields.io/badge/受賞実績-11件-D4A017?style=flat-square)](https://indo40722.github.io/portfolio/#awards)

@@ -1,6 +1,6 @@
 <div align="center">
 
-# こんにちは、印藤旭弘（Akihiro Indo）です 👋
+# こんにちは、Akihiroです 👋
 
 **HAL大阪 Web開発専攻｜2028年卒予定｜Webエンジニア志望**
 

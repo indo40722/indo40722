@@ -1,26 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
-<title id="title">Akihiro Indo — アイデアを、体験に。</title>
-<desc id="desc">A monochrome technical profile illustration showing a laptop, books, coffee and orbit lines.</desc>
-<g fill="none" stroke="#111111" stroke-width="2">
-  <ellipse cx="1000" cy="160" rx="175" ry="132"/>
-  <path d="M780 272H1180M1000 20V300M820 70L1170 250M820 250L1170 70"/>
-  <circle cx="1000" cy="42" r="5"/><circle cx="1170" cy="160" r="5"/>
-</g>
-<g fill="none" stroke="#FFFFFF" stroke-width="1">
-  <ellipse cx="1000" cy="160" rx="177" ry="134"/>
-  <path d="M780 274H1180M1002 20V300M820 72L1170 252M820 252L1170 72"/>
-</g>
-<g font-family="sans-serif" fill="#FFFFFF" stroke="#111111" stroke-width="2" paint-order="stroke">
-  <text x="62" y="54" font-size="18" font-weight="700" letter-spacing="2">AKIHIRO INDO / WEB DEVELOPER</text>
-  <text x="58" y="145" font-size="58" font-weight="900">アイデアを、</text>
-  <text x="58" y="217" font-size="58" font-weight="900">体験に。</text>
-  <text x="62" y="286" font-size="14" letter-spacing="2">WEB / INTERACTION / 3D / PHYSICAL OUTPUT</text>
-</g>
-<g transform="translate(900 78)" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round">
-  <path d="M0 10L125 -8L160 12L35 34Z"/><path d="M0 10V116L35 140V34Z"/><path d="M35 34V140L160 116V12"/>
-  <path d="M18 20L122 4L142 16L38 32Z" stroke-width="2"/><path d="M15 75L65 65M15 88L83 75M15 101L55 91" stroke-width="3"/>
-</g>
-<g transform="translate(860 208)" fill="none" stroke="#111111" stroke-width="4">
-  <path d="M0 0V28H25V0M25 7H35Q48 7 48 18Q48 28 35 28H25"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+  <title id="title">indo — Akihiro Indo</title>
+  <desc id="desc">A monochrome developer profile with an original isometric stage model, perspective guides and layered physical output.</desc>
+  <rect x="1" y="1" width="1198" height="438" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="56" y="48" fill="#8b949e" font-family="monospace" font-size="15" letter-spacing=".5">indo40722 / README.md</text>
+    <text x="1144" y="48" fill="#8b949e" font-family="monospace" font-size="12" text-anchor="end" letter-spacing="2">CREATIVE ENGINEERING / 2028</text>
+    <path d="M56 70H1144" stroke="#30363d"/>
+    <text x="54" y="224" fill="#f0f3f6" font-size="166" font-weight="800" letter-spacing="-12">indo</text>
+    <text x="62" y="263" fill="#f0f3f6" font-size="17" font-weight="700" letter-spacing="2.4">AKIHIRO INDO / WEB DEVELOPER</text>
+    <text x="62" y="318" fill="#f0f3f6" font-size="31" font-weight="700">IDEAS INTO EXPERIENCES.</text>
+    <text x="62" y="354" fill="#c9d1d9" font-size="16">Designing digital experiences that connect with the real world.</text>
+    <text x="62" y="403" fill="#8b949e" font-family="monospace" font-size="12" letter-spacing="2.1">WEB  /  INTERACTION  /  3D  /  PHYSICAL OUTPUT</text>
+  </g>
+  <g fill="none" stroke="#8b949e" stroke-width="1" opacity=".42">
+    <path d="M690 370L925 112L1160 370"/>
+    <path d="M730 370L925 156L1120 370"/>
+    <path d="M770 370L925 200L1080 370"/>
+    <path d="M810 370L925 244L1040 370"/>
+    <path d="M850 370L925 288L1000 370"/>
+    <path d="M690 370H1160M730 326H1120M770 282H1080M810 238H1040M850 194H1000"/>
+    <path d="M925 112V402M690 370L925 238L1160 370"/>
+  </g>
+  <g fill="#0d1117" stroke="#f0f3f6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M718 263L922 184L1118 260L914 341Z"/>
+    <path d="M718 263L914 341V370L718 292Z"/>
+    <path d="M914 341L1118 260V289L914 370Z"/>
+    <path d="M742 263L922 194L1094 260L914 328Z" stroke="#8b949e" stroke-width="1.2"/>
+    <path d="M760 280V350L782 359V289M760 350L782 359L805 350"/>
+    <path d="M870 324V390L892 399V333M870 390L892 399L915 390"/>
+    <path d="M1020 300V366L1042 375V309M1020 366L1042 375L1064 366"/>
+    <path d="M1080 277V340L1100 349V285"/>
+    <path d="M760 350L782 324M870 390L892 364M1020 366L1042 340"/>
+    <path d="M844 329L907 354L907 365L844 340Z"/>
+    <path d="M857 316L920 341L920 352L857 327Z"/>
+    <path d="M870 303L933 328L933 339L870 314Z"/>
+    <path d="M883 290L946 315L946 326L883 301Z"/>
+    <path d="M896 277L959 302L959 313L896 288Z"/>
+    <path d="M909 264L972 289L972 300L909 275Z"/>
+    <path d="M922 184L922 140L1118 216L1118 260"/>
+    <path d="M922 140L1118 216M944 149V192M982 164V207M1020 178V221M1058 193V236M1096 207V250"/>
+    <path d="M922 184L1118 260" stroke="#8b949e" stroke-width="1.2"/>
+    <path d="M1034 111L1090 89L1145 111L1089 133Z"/>
+    <path d="M1034 111V121L1089 143L1145 121V111"/>
+    <path d="M1046 137L1090 120L1133 137L1089 154Z" stroke="#8b949e" stroke-width="1.4"/>
+    <path d="M1046 137V146L1089 163L1133 146V137" stroke="#8b949e" stroke-width="1.4"/>
+  </g>
+  <g fill="none" stroke="#f0f3f6" stroke-width="1.5">
+    <path d="M742 230L922 161L1094 227" stroke-dasharray="5 6" opacity=".8"/>
+    <path d="M742 218V235M1094 215V232M922 149V166"/>
+    <path d="M706 397H1140" stroke="#30363d"/>
+  </g>
+  <g fill="#8b949e" font-family="monospace" font-size="10" letter-spacing="1.2">
+    <text x="705" y="414">01 / MODEL</text>
+    <text x="930" y="414" text-anchor="middle">02 / INTERACTION</text>
+    <text x="1140" y="414" text-anchor="end">03 / OUTPUT</text>
+  </g>
 </svg>

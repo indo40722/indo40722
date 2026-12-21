@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://indo40722.github.io/portfolio/">
-  <img src="./assets/profile-hero.gif?v=4" alt="舞台模型の部材が順番に組み上がり、完成した舞台が再び分解するアニメーション。印藤旭弘のプロフィール。" width="100%" />
+  <img src="./assets/profile-hero.gif?v=5" alt="舞台模型の部材が順番に組み上がり、完成した舞台が再び分解するアニメーション。印藤旭弘のプロフィール。" width="100%" />
 </a>
 
 <strong>HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定</strong>

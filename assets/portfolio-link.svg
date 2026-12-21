@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 142" role="img" aria-labelledby="title desc">
-  <title id="title">Portfolio — indo</title>
-  <desc id="desc">A monochrome portfolio link card with an isometric layered mark and an arrow.</desc>
+  <title id="title">ポートフォリオ — 印藤旭弘</title>
+  <desc id="desc">作品、活動、設計の背景をまとめたポートフォリオへのリンク。</desc>
   <rect x="1" y="1" width="1198" height="140" rx="10" fill="#0d1117" stroke="#8b949e" stroke-width="2"/>
   <g fill="none" stroke="#f0f3f6" stroke-width="2.2" stroke-linejoin="round">
     <path d="M62 56L104 36L146 56L104 77Z"/>
@@ -9,9 +9,9 @@
     <path d="M78 70L104 83L130 70"/>
     <path d="M78 56L104 69L130 56"/>
   </g>
-  <g font-family="Arial, Helvetica, sans-serif">
-    <text x="190" y="58" fill="#f0f3f6" font-size="27" font-weight="700" letter-spacing="1.2">PORTFOLIO</text>
-    <text x="190" y="91" fill="#c9d1d9" font-size="18">Projects / Activities / Design Decisions</text>
+  <g font-family="Noto Sans JP, sans-serif">
+    <text x="190" y="58" fill="#f0f3f6" font-size="27" font-weight="700" letter-spacing="1.2">ポートフォリオ</text>
+    <text x="190" y="91" fill="#c9d1d9" font-size="18">作品・活動・設計の背景を見る</text>
     <text x="190" y="117" fill="#8b949e" font-family="monospace" font-size="12">indo40722.github.io/portfolio</text>
   </g>
   <g fill="none" stroke="#f0f3f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">

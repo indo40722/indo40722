@@ -1,19 +1,20 @@
 <div align="center">
 
-<img src="./assets/profile-hero.svg" alt="indo — Akihiro Indo. Web development, interaction, 3D and physical output." width="100%" />
+<a href="https://indo40722.github.io/portfolio/">
+  <img src="./assets/profile-hero.gif?v=4" alt="舞台模型の部材が順番に組み上がり、完成した舞台が再び分解するアニメーション。印藤旭弘のプロフィール。" width="100%" />
+</a>
 
-<strong>アイデアを、体験に。</strong><br />
-HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
+<strong>HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定</strong>
 
 <a href="https://indo40722.github.io/portfolio/">
-  <img src="./assets/portfolio-link.svg" alt="Portfolio — Projects, Activities, Design Decisions" width="100%" />
+  <img src="./assets/portfolio-link.svg" alt="ポートフォリオ — 作品・活動・設計の背景を見る" width="100%" />
 </a>
 
 </div>
 
 ---
 
-## 01 / ABOUT
+## 自己紹介
 
 高校演劇部で舞台装置・脚本・活動運営に関わった経験から、現場の不便をデジタルで解決したいと考え、Web開発を学び始めました。
 
@@ -21,13 +22,13 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 ---
 
-## 02 / SELECTED WORKS
+## 代表作品
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://indo40722.github.io/portfolio/#/works/perspective-ads">
-        <img src="./assets/projects/perspective-ads.webp" alt="Perspective Ads — 一歩ずれると、広告の奥が見える。" width="100%" />
+        <img src="./assets/projects/perspective-ads.webp" alt="Perspective Ads — 視点を変えると広告の奥が見えるインタラクティブ広告" width="100%" />
       </a>
       <h3>01 — Perspective Ads</h3>
       <p>見る位置を少し変えると、広告の奥に隠れた情報が現れるインタラクティブ広告。Webカメラによる視点推定とOff-Axis Projectionで、視点に応じて3D空間を変化させます。</p>
@@ -37,25 +38,25 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
     </td>
     <td width="50%" valign="top">
       <a href="https://indo40722.github.io/portfolio/#/works/stage-builder">
-        <img src="./assets/projects/stage-builder.png" alt="舞台模型ビルダー — 3D配置画面" width="100%" />
+        <img src="./assets/projects/stage-builder.png" alt="舞台模型ビルダー — 舞台部材を3D空間に配置した画面" width="100%" />
       </a>
       <h3>02 — 舞台模型ビルダー</h3>
       <p>舞台部材を実寸で組み合わせ、3D配置・平面図・STL / 3MF出力へつなぐツール。35種類の定型部品と共通の配置データから、複数形式の成果物を生成します。</p>
       <p><strong>個人開発 · 技育博2026 Vol.2 出展</strong></p>
       <p><sub>JavaScript / Vite / Three.js / Python / Supabase / PDF.js / Manifold</sub></p>
-      <p><a href="https://butai-model-builder-2026.vercel.app">Live Demo</a> · <a href="https://indo40722.github.io/portfolio/#/works/stage-builder">作品詳細</a></p>
+      <p><a href="https://butai-model-builder-2026.vercel.app">デモ</a> · <a href="https://indo40722.github.io/portfolio/#/works/stage-builder">作品詳細</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://indo40722.github.io/portfolio/#/works/omoi">
-        <img src="./assets/projects/omoi.png" alt="omoi — ブラウザ上の立体レイヤーアートプレビュー" width="100%" />
+        <img src="./assets/projects/omoi.png" alt="omoi — 思い出の写真から作る立体レイヤーアートのプレビュー" width="100%" />
       </a>
       <h3>03 — omoi</h3>
       <p>複数の思い出写真を、日常に飾れる立体レイヤーアートへ再構成するプロダクト。担当した物理出力エンジンでは、作品データからSTLと印刷用PDF / JPEGを生成します。</p>
       <p><strong>チーム制作 · Tornado 2026 NTTレゾナントテクノロジー賞</strong></p>
       <p><sub>担当技術：Python / FastAPI / Pydantic / Pillow / NumPy</sub></p>
-      <p><a href="https://omoi-506412.web.app/">Live Demo</a> · <a href="https://indo40722.github.io/portfolio/#/works/omoi">作品詳細</a></p>
+      <p><a href="https://omoi-506412.web.app/">デモ</a> · <a href="https://indo40722.github.io/portfolio/#/works/omoi">作品詳細</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/indo40722/vcl-case-study">
@@ -65,14 +66,14 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
       <p>Joy-Con操作と3D表現を組み合わせ、化学実験を安全に体験できる学習システム。4人チームのリーダー兼フロントエンド・画面体験担当として、入力方式の検証やJoy-Con連携を担当しました。</p>
       <p><strong>HAL EVENT WEEK 金賞</strong></p>
       <p><sub>JavaScript / Node.js / Socket.IO / Three.js / Joy-Con</sub></p>
-      <p><a href="https://github.com/indo40722/vcl-case-study">Case Study</a> · <a href="https://indo40722.github.io/portfolio/#/works/vcl">作品詳細</a></p>
+      <p><a href="https://github.com/indo40722/vcl-case-study">制作記録</a> · <a href="https://indo40722.github.io/portfolio/#/works/vcl">作品詳細</a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 03 / MORE PROJECTS
+## その他の制作
 
 <details>
 <summary><strong>Hoppy</strong> — Webシステム学内コンペ 銀賞</summary>
@@ -109,23 +110,23 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 ---
 
-## 04 / TECHNOLOGIES
+## 技術スタック
 
-| FIELD | TECHNOLOGIES |
+| 分野 | 技術 |
 | --- | --- |
-| Languages | Python · TypeScript · JavaScript · HTML · CSS |
-| Frontend | React · Next.js · Vite · Tailwind CSS |
-| Backend / API | Flask · FastAPI · Node.js · Socket.IO · Pydantic |
-| Database | MySQL · MariaDB · Supabase · SQL · RLS |
-| 3D / Physical Output | Three.js · Manifold · PDF.js · STL · 3MF · 2D Canvas |
-| Image Processing | OpenCV · MediaPipe · Pillow · NumPy |
-| Development | Git · GitHub · Playwright · GitHub Actions |
+| 言語 | Python · TypeScript · JavaScript · HTML · CSS |
+| フロントエンド | React · Next.js · Vite · Tailwind CSS |
+| バックエンド / API | Flask · FastAPI · Node.js · Socket.IO · Pydantic |
+| データベース | MySQL · MariaDB · Supabase · SQL · RLS |
+| 3D / 物理出力 | Three.js · Manifold · PDF.js · STL · 3MF · 2D Canvas |
+| 画像処理 | OpenCV · MediaPipe · Pillow · NumPy |
+| 開発・テスト | Git · GitHub · Playwright · GitHub Actions |
 
 制作・検証で使用した技術を掲載しています。チーム全体で使用した技術も含むため、本人の担当範囲は各作品の説明を参照してください。
 
 ---
 
-## 05 / RECOGNITION
+## 受賞・実績
 
 - **2026.11** — 技育展2026 決勝大会：SHIFT賞（スポンサー賞） / Perspective Ads
 - **2026.09** — Tornado 2026：NTTレゾナントテクノロジー賞（チーム） / omoi
@@ -137,7 +138,7 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 ---
 
-## 06 / APPROACH
+## 制作で大切にしていること
 
 - 使う人の迷いや不安を、機能や画面の設計に落とし込む
 - 複数の実現方法を比較し、目的に合う技術を選ぶ
@@ -147,8 +148,8 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 <div align="center">
 
-[Portfolio — 作品・活動・設計判断を見る](https://indo40722.github.io/portfolio/)
+[ポートフォリオを見る](https://indo40722.github.io/portfolio/)
 
-<sub>AKIHIRO INDO / WEB DEVELOPER</sub>
+<sub>印藤旭弘 / Web開発エンジニア</sub>
 
 </div>

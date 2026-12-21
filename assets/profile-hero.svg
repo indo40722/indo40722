@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Akihiro Indo — アイデアを、体験に。</title>
+<desc id="desc">A monochrome technical profile illustration showing a laptop, books, coffee and orbit lines.</desc>
+<g fill="none" stroke="#111111" stroke-width="2">
+  <ellipse cx="1000" cy="160" rx="175" ry="132"/>
+  <path d="M780 272H1180M1000 20V300M820 70L1170 250M820 250L1170 70"/>
+  <circle cx="1000" cy="42" r="5"/><circle cx="1170" cy="160" r="5"/>
+</g>
+<g fill="none" stroke="#FFFFFF" stroke-width="1">
+  <ellipse cx="1000" cy="160" rx="177" ry="134"/>
+  <path d="M780 274H1180M1002 20V300M820 72L1170 252M820 252L1170 72"/>
+</g>
+<g font-family="sans-serif" fill="#FFFFFF" stroke="#111111" stroke-width="2" paint-order="stroke">
+  <text x="62" y="54" font-size="18" font-weight="700" letter-spacing="2">AKIHIRO INDO / WEB DEVELOPER</text>
+  <text x="58" y="145" font-size="58" font-weight="900">アイデアを、</text>
+  <text x="58" y="217" font-size="58" font-weight="900">体験に。</text>
+  <text x="62" y="286" font-size="14" letter-spacing="2">WEB / INTERACTION / 3D / PHYSICAL OUTPUT</text>
+</g>
+<g transform="translate(900 78)" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round">
+  <path d="M0 10L125 -8L160 12L35 34Z"/><path d="M0 10V116L35 140V34Z"/><path d="M35 34V140L160 116V12"/>
+  <path d="M18 20L122 4L142 16L38 32Z" stroke-width="2"/><path d="M15 75L65 65M15 88L83 75M15 101L55 91" stroke-width="3"/>
+</g>
+<g transform="translate(860 208)" fill="none" stroke="#111111" stroke-width="4">
+  <path d="M0 0V28H25V0M25 7H35Q48 7 48 18Q48 28 35 28H25"/>
+</g>
+</svg>

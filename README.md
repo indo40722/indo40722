@@ -2,10 +2,11 @@
 
 <img src="./assets/profile-hero.svg" alt="indo — Akihiro Indo. Web development, interaction, 3D and physical output." width="100%" />
 
+<strong>アイデアを、体験に。</strong><br />
 HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 <a href="https://indo40722.github.io/portfolio/">
-  <img src="./assets/portfolio-link.svg" alt="Portfolio — 作品・活動・設計判断をまとめています。" width="100%" />
+  <img src="./assets/portfolio-link.svg" alt="Portfolio — Projects, Activities, Design Decisions" width="100%" />
 </a>
 
 </div>
@@ -146,9 +147,7 @@ HAL大阪 高度情報学科 WEB開発エンジニア専攻 · 2028年卒予定
 
 <div align="center">
 
-<a href="https://indo40722.github.io/portfolio/">
-  <img src="./assets/portfolio-link.svg" alt="Portfolio — 作品・活動・設計判断を見る" width="100%" />
-</a>
+[Portfolio — 作品・活動・設計判断を見る](https://indo40722.github.io/portfolio/)
 
 <sub>AKIHIRO INDO / WEB DEVELOPER</sub>
 

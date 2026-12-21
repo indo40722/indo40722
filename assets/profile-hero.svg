@@ -1,56 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Akihiro — アイデアを、体験に。</title>
-  <desc id="desc">Web development, interaction, spatial design and physical output represented by a blueprint-inspired geometric composition.</desc>
-  <defs>
-    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#193BB8"/><stop offset="1" stop-color="#102B88"/></linearGradient>
-    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".92"/><stop offset="1" stop-color="#BBD0FF" stop-opacity=".22"/></linearGradient>
-    <clipPath id="right"><path d="M760 0H1200V360H620Z"/></clipPath>
-  </defs>
-  <rect width="1200" height="360" fill="#F5F2E9"/>
-  <path d="M760 0H1200V360H620Z" fill="url(#blue)"/>
-  <g fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="1" clip-path="url(#right)">
-    <path d="M620 40H1220M600 80H1220M580 120H1220M560 160H1220M540 200H1220M520 240H1220M500 280H1220M480 320H1220"/>
-    <path d="M700 -20V390M760 -20V390M820 -20V390M880 -20V390M940 -20V390M1000 -20V390M1060 -20V390M1120 -20V390M1180 -20V390"/>
-    <path d="M660 360L900 0M760 360L1000 0M860 360L1100 0M960 360L1200 0"/>
-  </g>
-  <g font-family="'Noto Sans JP','Hiragino Kaku Gothic ProN',Meiryo,sans-serif">
-    <path d="M64 58H82L70 84H52Z" fill="#2450D9"/>
-    <text x="98" y="78" fill="#17233D" font-size="18" font-weight="800" letter-spacing="2.2">AKIHIRO / WEB DEVELOPER</text>
-    <text x="64" y="170" fill="#17233D" font-size="67" font-weight="900" letter-spacing="-2">アイデアを、</text>
-    <text x="64" y="246" fill="#17233D" font-size="67" font-weight="900" letter-spacing="-2">体験に<tspan fill="#2450D9">。</tspan></text>
-    <path d="M66 270H410" stroke="#F3C928" stroke-width="8"/>
-    <text x="66" y="316" fill="#34415B" font-size="15" font-weight="800" letter-spacing="3.2">DESIGN  ×  ENGINEERING  ×  EXPERIENCE</text>
-    <text x="66" y="340" fill="#647087" font-size="10" font-weight="700" letter-spacing="1.8">OSAKA, JAPAN  /  CLASS OF 2028</text>
-  </g>
-  <g clip-path="url(#right)">
-    <g fill="none" stroke="#DCE8FF" stroke-opacity=".58" stroke-width="1.2">
-      <path d="M690 286L952 132L1210 286L948 440Z"/><path d="M742 286L952 162L1158 286L948 410Z"/>
-      <path d="M794 286L952 194L1106 286L948 378Z"/><path d="M846 286L952 225L1054 286L948 347Z"/>
-      <path d="M948 132V440M690 286H1210M820 208L1078 362M1078 208L820 362"/>
-    </g>
-    <g transform="translate(890 52)">
-      <path d="M0 35L142 0L252 54L108 92Z" fill="#FFFFFF" fill-opacity=".18" stroke="#DDE8FF" stroke-opacity=".75"/>
-      <path d="M0 35V145L108 202V92Z" fill="#FFFFFF" fill-opacity=".10" stroke="#DDE8FF" stroke-opacity=".58"/>
-      <path d="M108 92V202L252 151V54Z" fill="#071C65" fill-opacity=".28" stroke="#DDE8FF" stroke-opacity=".58"/>
-      <path d="M20 45L142 17L228 58L105 88Z" fill="#10245D" fill-opacity=".86"/>
-      <circle cx="27" cy="47" r="4" fill="#F3C928"/><circle cx="41" cy="43" r="4" fill="#FFFFFF"/><circle cx="55" cy="39" r="4" fill="#FFFFFF" fill-opacity=".7"/>
-      <g stroke="#9EBBFF" stroke-width="3" stroke-linecap="round"><path d="M34 73L74 63M34 86L112 67M34 99L91 85M34 112L139 83"/></g>
-      <path d="M34 128L95 104" stroke="#F3C928" stroke-width="5" stroke-linecap="round"/>
-    </g>
-    <g transform="translate(1000 178)">
-      <path d="M0 28L92 0L178 34L85 66Z" fill="url(#glass)" stroke="#FFFFFF" stroke-width="1.4"/>
-      <path d="M0 28V104L85 143V66Z" fill="#FFFFFF" fill-opacity=".18" stroke="#FFFFFF" stroke-opacity=".72"/>
-      <path d="M85 66V143L178 103V34Z" fill="#9AB8FF" fill-opacity=".28" stroke="#FFFFFF" stroke-opacity=".72"/>
-      <path d="M20 34L92 13L156 38L84 61Z" fill="#FFFFFF" fill-opacity=".8"/>
-      <rect x="34" y="37" width="52" height="27" rx="4" transform="skewY(-18)" fill="#2450D9" fill-opacity=".88"/>
-      <path d="M106 29L143 18M106 42L154 28" stroke="#2450D9" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
-    </g>
-    <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity=".85"><path d="M806 90C840 36 887 25 925 43"/><path d="M1122 62C1160 35 1194 43 1214 72"/><path d="M1090 296C1144 322 1180 316 1206 290"/></g>
-    <g fill="#FFFFFF"><circle cx="806" cy="90" r="5"/><circle cx="925" cy="43" r="5"/><circle cx="1122" cy="62" r="5"/><circle cx="1214" cy="72" r="5"/></g>
-    <g transform="translate(748 214)">
-      <path d="M0 20L40 0L80 20L40 42Z" fill="#F3C928"/><path d="M0 20V65L40 88V42Z" fill="#E8B91E"/><path d="M40 42V88L80 65V20Z" fill="#FFD94F"/>
-      <path d="M40 0V42" stroke="#FFF2B5" stroke-width="1.5"/>
-    </g>
-    <text x="1070" y="335" fill="#DCE8FF" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.2" text-anchor="middle">SPACE / INTERACTION / OUTPUT</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Akihiro Indo — アイデアを、体験に。</title>
+<desc id="desc">A monochrome technical profile illustration showing a laptop, books, coffee and orbit lines.</desc>
+<g fill="none" stroke="#111111" stroke-width="2">
+  <ellipse cx="1000" cy="160" rx="175" ry="132"/>
+  <path d="M780 272H1180M1000 20V300M820 70L1170 250M820 250L1170 70"/>
+  <circle cx="1000" cy="42" r="5"/><circle cx="1170" cy="160" r="5"/>
+</g>
+<g fill="none" stroke="#FFFFFF" stroke-width="1">
+  <ellipse cx="1000" cy="160" rx="177" ry="134"/>
+  <path d="M780 274H1180M1002 20V300M820 72L1170 252M820 252L1170 72"/>
+</g>
+<g font-family="sans-serif" fill="#FFFFFF" stroke="#111111" stroke-width="2" paint-order="stroke">
+  <text x="62" y="54" font-size="18" font-weight="700" letter-spacing="2">AKIHIRO INDO / WEB DEVELOPER</text>
+  <text x="58" y="145" font-size="58" font-weight="900">アイデアを、</text>
+  <text x="58" y="217" font-size="58" font-weight="900">体験に。</text>
+  <text x="62" y="286" font-size="14" letter-spacing="2">WEB / INTERACTION / 3D / PHYSICAL OUTPUT</text>
+</g>
+<g transform="translate(900 78)" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round">
+  <path d="M0 10L125 -8L160 12L35 34Z"/><path d="M0 10V116L35 140V34Z"/><path d="M35 34V140L160 116V12"/>
+  <path d="M18 20L122 4L142 16L38 32Z" stroke-width="2"/><path d="M15 75L65 65M15 88L83 75M15 101L55 91" stroke-width="3"/>
+</g>
+<g transform="translate(860 208)" fill="none" stroke="#111111" stroke-width="4">
+  <path d="M0 0V28H25V0M25 7H35Q48 7 48 18Q48 28 35 28H25"/>
+</g>
 </svg>
